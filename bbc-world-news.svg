@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="527" height="289" viewBox="0 0 527 289" role="img" aria-labelledby="title">
+  <title id="title">BBC World News</title>
+  <rect width="527" height="289" fill="#c92726"/>
+  <g fill="#fff" font-family="Arial, Helvetica, sans-serif">
+    <g font-size="47" font-weight="700" text-anchor="middle">
+      <rect x="173" y="36" width="56" height="52" fill="#fff"/>
+      <rect x="235" y="36" width="56" height="52" fill="#fff"/>
+      <rect x="297" y="36" width="56" height="52" fill="#fff"/>
+      <text x="201" y="77" fill="#c92726">B</text>
+      <text x="263" y="77" fill="#c92726">B</text>
+      <text x="325" y="77" fill="#c92726">C</text>
+    </g>
+    <text x="263.5" y="169" font-size="67" font-weight="400" text-anchor="middle">WORLD</text>
+    <text x="263.5" y="249" font-size="67" font-weight="400" text-anchor="middle">NEWS</text>
+  </g>
+</svg>
