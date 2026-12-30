@@ -1,0 +1,45 @@
+.box1{
+    height: 150px;
+    width: 200px;
+    border-radius: 2px;
+    background-color: rgb(246, 243, 243);
+    box-shadow: 2px 2px 2px 2px grey;
+    margin:0px 15px 0px 0px;
+    align-items: center;
+    padding-top: 5px;
+}
+.box2{
+    height: 150px;
+    width: 200px;
+    border-radius: 2px;
+    background-color: rgba(246, 243, 243);
+    box-shadow: 2px 2px 2px 2px grey;
+       margin:0px 15px 1px 0px;
+        padding-top: 5px;
+}
+.box3{
+    height: 150px;
+    width: 200px;
+    border-radius: 2px;
+    background-color: rgb(246, 243, 243);
+    box-shadow: 2px 2px 2px 2px grey;
+       margin:0px 15px 0px 0px;
+        padding-top: 5px;
+}
+.circle1{
+    height: 45px;
+    width: 45px;
+    border-radius: 45px;
+    background-color: blue;
+    color:white;
+    padding: 4px;
+    margin-bottom:12px;
+    margin-top: 6px;
+    align-items: center;
+}
+.outer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
