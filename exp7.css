@@ -1,0 +1,30 @@
+.nav{
+    height: 50px;
+    width: 800px;
+    background-color: rgb(102, 98, 98);
+    color: black;
+    text-align: center;
+    padding-top: 1px;
+    padding-bottom:4px;
+}
+.box{
+    padding: 3px;
+    margin: 5px;
+    height:30px;
+    width: fit-content;
+    background-color: aqua;
+    display: inline-block;
+
+}
+.Box{
+        padding: 3px;
+    margin: 5px;
+    height:30px;
+    width: fit-content;
+    background-color: rgb(44, 175, 14);
+    display: inline-block;
+
+}
+span{
+    color: rgb(207, 3, 3);
+}
